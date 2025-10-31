@@ -6,6 +6,8 @@ import sys
 import git
 from openai import OpenAI
 
+import utils.transport
+import utils.session
 client = OpenAI()
 
 
