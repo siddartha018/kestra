@@ -6,7 +6,6 @@ build/
 target/
 out/
 .idea
-.vscode
 prettierrc.js
 *.iml
 *.ipr
@@ -40,7 +39,6 @@ ui/utils/CHANGELOG.md
 ui/test-report.junit.xml
 
 ### Docker
-/.env
 docker-compose*.overide.yml
 docker/app/plugins/*.jar
 docker/app/kestra
@@ -60,3 +58,4 @@ core/src/main/resources/gradle.properties
 *storybook.log
 storybook-static
 /jmh-benchmarks/src/main/resources/gradle.properties
+config.bat
